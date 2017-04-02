@@ -1,7 +1,7 @@
-##Lectures
+## Lectures
 
-##Labs
+## Labs
 
-##Project
+## Project
 
-##Resources
+## Resources
