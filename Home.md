@@ -1,6 +1,6 @@
 ## Lectures
 
-[Intro to Geovisualization](wk01/readme.md)
+[Intro to Geovisualization](https://github.com/jakobzhao/GeovisualAnalytics/blob/master/wk01/readme.md)
 
 ## Labs
 
